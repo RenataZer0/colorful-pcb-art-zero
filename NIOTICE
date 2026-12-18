@@ -1,0 +1,54 @@
+NOTICE & DISCLAIMER / 版权声明与免责说明
+
+1. Author Attribution & License / 原创部分署名与协议
+   Repository: https://github.com/RenataZer0/pcb-art-zero
+   Copyright (c) 2026 RenataZer0
+
+   Original PCB layout, layer separation, silkscreen/ENIG gold styling,
+   and documentation created by RenataZer0 in this repository are licensed
+   under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/;
+   see the LICENSE file for full terms). Non-commercial sharing and
+   adaptation are permitted provided you credit RenataZer0 with a link
+   back to this repository, indicate any changes made, and distribute
+   derivative works under CC BY-NC-SA 4.0 (this version or later).
+   Commercial use, resale, or removing attribution is not permitted.
+
+   本仓库中由 RenataZer0 原创的 PCB 版面设计、分层处理、沉金/丝印工艺编排
+   及说明文档采用 CC BY-NC-SA 4.0 协议开源（协议全文见根目录 LICENSE 文件，
+   摘要见 https://creativecommons.org/licenses/by-nc-sa/4.0/）。
+   在非商业前提下允许复刻、分享与二次修改，但必须保留作者 RenataZer0 署名
+   及本仓库原链接、注明所做的修改，并将衍生作品继续以 CC BY-NC-SA 4.0
+   （该版本或更高版本）开源；禁止任何形式的商用倒卖或去署名二次分发。
+
+2. Unofficial Fan-Art Disclaimer / 非官方同人声明
+   This is an unofficial, non-commercial fan-art project inspired by
+   "Dragon Raja" (《龙族》). All rights to the original characters, names,
+   trademarks, and universe elements (e.g., Zero / Renata, DRAGON RAJA)
+   belong to their respective copyright holders. Such third-party IP—as
+   well as any third-party reference artwork or manufacturing marks (if
+   any)—is NOT covered by or licensed under CC BY-NC-SA 4.0. This
+   repository is not affiliated with, endorsed by, or sponsored by the
+   official rights holders. If any rights holder believes content in this
+   repository infringes their rights, please contact the maintainer via
+   GitHub Issues for prompt review or removal.
+
+   本项目为《龙族》主题非官方、非商业同人艺术作品，所涉原作角色名、设定、
+   商标及相关知识产权（如 Zero / Renata、DRAGON RAJA 等）均归原作者及
+   官方版权方所有。上述第三方知识产权，以及可能涉及的其他第三方素材或板厂
+   标识（如有），均不包含在 CC BY-NC-SA 4.0 开源授权范围内。本项目与官方
+   无任何隶属、授权或合作关系。如相关权利方认为本仓库内容存在侵权，请通过
+   GitHub Issues 联系维护者，核实后将配合处理或下架。
+
+3. No Warranty / 无担保声明
+   All design files and Gerber archives are provided "AS IS", without
+   warranty of any kind (see Section 5 of LICENSE). Users are responsible
+   for verifying dimensions, solder mask openings, silkscreen, and
+   manufacturer requirements before placing any fabrication order.
+
+   本仓库文件按“现状”提供，不作任何明示或暗示的担保（详见根目录 LICENSE
+   文件第 5 条）。下单打样前请务必自行在板厂预览器中核对尺寸、开窗、丝印与
+   工艺要求，因直接下单造成的任何损失由使用者自行承担。
+
+Note: If any discrepancy exists between this notice and the license text,
+the full English CC BY-NC-SA 4.0 text in LICENSE governs.
+说明：如本声明与协议条款存在理解差异，以根目录 LICENSE 中的官方英文全文为准。
